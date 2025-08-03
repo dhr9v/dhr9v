@@ -1,16 +1,26 @@
-## Hi there 👋
+# Dhruv Jain
 
-<!--
-**dhr9v/dhr9v** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Hi, I'm Dhruv — a BTech student specializing in Artificial Intelligence & Machine Learning (AI/ML).  
+📍 Based in Delhi, India.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 BTech in AI & ML
+- 🐍 Python & Machine Learning enthusiast
+- ⚙️ Currently learning: **Go** and **Rust**
+
+## Featured Projects
+
+- [Aim-Trainer](https://github.com/dhr9v/Aim-Trainer)  
+  Minimalist browser-based aim trainer game.
+
+- [Slot-Machine-Game](https://github.com/dhr9v/Slot-Machine-Game)  
+  Classic slot machine simulation built with Python.
+
+- [madlib-gen](https://github.com/dhr9v/madlib-gen)  
+  Madlib generator — fill-in-the-blanks fun with Python.
+
+## Get in Touch
+
+- 📫 [GitHub](https://github.com/dhr9v)
+- 💬 [Discord: dhr9v](https://discord.com/users/dhr9v)
