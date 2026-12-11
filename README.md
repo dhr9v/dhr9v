@@ -36,17 +36,6 @@ I enjoy building AI-powered applications, experimenting with LLMs, developing in
   - File management and project organization.
   - Built using Python, CustomTkinter, and Gemini API.
 
-### 💻 Python & Development
-
-- **[Aim-Trainer](https://github.com/dhr9v/Aim-Trainer)**  
-  Minimalist browser-based aim trainer game.
-
-- **[Slot-Machine-Game](https://github.com/dhr9v/Slot-Machine-Game)**  
-  Classic slot machine simulation built with Python.
-
-- **[madlib-gen](https://github.com/dhr9v/madlib-gen)**  
-  Madlib generator — fill-in-the-blanks fun with Python.
-
 ## Tech Stack & Interests
 
 - **Languages:** Python, C, Go, Rust (learning)
